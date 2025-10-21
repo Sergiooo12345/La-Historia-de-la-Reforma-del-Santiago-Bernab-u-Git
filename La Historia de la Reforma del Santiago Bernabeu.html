@@ -6,6 +6,7 @@
     <style>
         a:hover {
             cursor: pointer;
+            color: royalblue;
         }
         img:hover {
             transform: scale(1.1);
@@ -19,17 +20,17 @@
             background: linear-gradient(to bottom, white, rgb(222, 236, 250));
         }
         .logo_izq {
-            position: absolute; 
+            position: fixed; 
             top: 0;
             left: 0;
-            width: 50px;
+            width: 25px;
             border-radius: 10px;
         }
         .logo_der {
-            position: absolute; 
+            position: fixed; 
             top: 0;
             right: 0;
-            width: 50px;
+            width: 25px;
             border-radius: 10px;
         }
         h1{
@@ -49,10 +50,44 @@
             margin-right: auto;
             border-radius: 10px;  
         }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            text-align: center;
+            padding: 10px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: darkblue;
+            font-weight: bold;
+        }
+        nav a:hover {
+            cursor: pointer;
+            color: royalblue;
+        }
+        body {
+            margin-top: 60px;
+        }
     </style>
 </head>
 
 <body>
+    <nav>
+        <a href="#1">Contexto</a>
+        <a href="#2">Proyecto</a>
+        <a href="#3">Obras</a>
+        <a href="#4">Características</a>
+        <a href="#5">Financiación</a>
+        <a href="#6">Finalización</a>
+        <a href="#7">Impacto</a>
+    </nav>
+    
     <a id="top"></a>
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkkDXmyM3YRC5xaUKyYDpdvysWUzlLCIY89Q&s" class="logo_izq">
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkkDXmyM3YRC5xaUKyYDpdvysWUzlLCIY89Q&s" class="logo_der">
